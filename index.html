@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="utf-8" />
+    <title>Pagina para preparar examen 3 de Julio 2026</title>
+    <meta name="description" content="Ejercicios que haremos en clase del curso de confección de páginas web" />
+    <meta name="keywords" content="html,css,javascript,web,curso,ejercicio" />
+    <meta name="author" content="Alfonso Rubio Rioseras" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="img/fav-icon.png" />
+    <!-- Cargo iconos básicos de bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <!-- Cargo hoja de estilos de bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Cargo mi hoja de estilos (cargar siempre al final) -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Cargo mi fichero .js -->
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+    </header>
+
+    <main class="container mt-5">
+        
+        <!-- SECCIÓN: CONVERSOR BITCOIN -->
+        <section class="glass-card">
+            <h1 class="text-center bitcoin-title"><i class="bi bi-currency-bitcoin"></i> Transformador de Bitcoins a euros v1</h1>
+            <form class="row">
+                <div class="col-md-6 mx-auto">
+                    <label for="bitcoin">Cantidad en Bitcoins</label>
+                    <input class="form-control mb-3" type="number" id="bitcoin" placeholder="Ej. 1" />
+                    <label for="moneda">Transformar en</label>
+                    <select id="moneda" class="form-select">
+                        <option value="" selected disabled>Euros (Por defecto)</option>
+                    </select>
+                </div>
+                <div class="col-12 mt-4 text-center">
+                    <button class="btn btn-primary neon-btn" type="button" onclick="transformar()">Transformar</button>
+                </div>
+            </form>
+
+            <div class="table-responsive mt-5">
+                <table class="table table-dark table-striped text-center">
+                    <thead>
+                        <tr>
+                            <th>Moneda Origen</th>
+                            <th>Valor en divisa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Euros</td>
+                            <td id="cantidad-euros">0 €</td>
+                        </tr>
+                        <tr>
+                            <td>Dólares</td>
+                            <td id="cantidad-dolares">0 $</td>
+                        </tr>
+                        <tr>
+                            <td>Libras</td>
+                            <td id="cantidad-libras">0 £</td>
+                        </tr>
+                        <tr>
+                            <td>Rupias</td>
+                            <td id="cantidad-rupias">0 ₹</td>
+                        </tr>
+                        <tr class="table-active">
+                            <th>Total Bitcoins</th>
+                            <th id="cantidad-bitcoins" class="text-warning">0 ₿</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: FECHAS -->
+        <section class="glass-card" id="fechas-section">
+            <h1><i class="bi bi-calendar-check"></i> Aquí vamos a trabajar con fechas</h1>
+
+            <p id="mensaje"></p>
+            <p id="diasemana"></p>
+            <p id="mesactual"></p>
+
+            <hr class="my-4 border-secondary">
+            
+            <h2 class="h4"><i class="bi bi-calculator"></i> Diferencia en días entre dos fechas</h2>
+            <form class="row mt-3">
+                  <div class="col-md-6 mb-3">
+                      <label for="fecha1">Fecha incial</label>
+                      <input class="form-control" id="fecha1" type="date" name="fecha1">
+                  </div>
+                  <div class="col-md-6 mb-3">
+                      <label for="fecha2">Fecha final</label>
+                      <input class="form-control" id="fecha2" type="date" name="fecha2">
+                  </div>
+                  <div class="col-12 text-center mt-2">
+                      <button class="btn btn-primary neon-btn" type="button" onclick="evaluar()">Evaluar</button>
+                  </div>
+            </form>
+            <p id="resultadoFechas" class="mt-4"></p>
+
+            <div id="foto" class="text-center mt-4"></div>
+        </section>
+
+        <!-- SECCIÓN: CONTADOR INTERACTIVO -->
+        <section class="glass-card">
+            <h1><i class="bi bi-keyboard"></i> Contador de caracteres interactivo</h1>
+            <form class="row">
+                <div class="col-md-8 mx-auto">
+                    <label for="cadena">Escriba un texto para contar sus letras</label>
+                    <input class="form-control mb-3" type="text" id="cadena" name="cadena" placeholder="Escribe aquí...">
+                    <div class="text-center">
+                        <button class="btn btn-primary neon-btn" type="button" onclick="contar()">Contar</button>
+                    </div>
+                </div>
+            </form>
+            <p id="resultado" class="mt-4"></p>
+        </section>
+
+        <!-- SECCIÓN: TEXTOS -->
+        <section class="glass-card">
+            <h1><i class="bi bi-type"></i> Ejemplos: Funciones de Texto</h1>
+            <p id="ejemplo1"></p>
+            <p id="ejemplo2"></p>
+            <p id="ejemplo3"></p>
+            <p id="ejemplo4"></p>
+            <p id="ejemplo5"></p>
+            <p id="ejemplo6"></p>
+            <p id="ejemplo7"></p>
+            <p id="ejemplo8"></p>
+            <p id="ejemplo9"></p>
+            <p id="ejemplo10"></p>
+            <p id="ejemplo11"></p>
+            <p id="ejemplo12"></p>
+            <p id="ejemplo13"></p>
+            <p id="ejemplo14"></p>
+            <p id="ejemplo15"></p>
+            <p id="ejemplo16"></p>
+            <p id="ejemplo17"></p>
+            <p id="ejemplo18"></p>
+            <p id="ejemplo19"></p>
+            <p id="ejemplo20"></p>
+            <p id="ejemplo21"></p>
+        </section>
+
+        <!-- SECCIÓN: NÚMEROS -->
+        <section class="glass-card">
+            <h1><i class="bi bi-123"></i> Ejemplos: Funciones de Números</h1>
+            <p id="numEjemplo1"></p>
+            <p id="numEjemplo2"></p>
+            <p id="numEjemplo3"></p>
+            <p id="numEjemplo4"></p>
+            <p id="numEjemplo5"></p>
+            <p id="numEjemplo6"></p>
+            <p id="numEjemplo7"></p>
+            <p id="numEjemplo8"></p>
+            <p id="numEjemplo9"></p>
+            <p id="numEjemplo10"></p>
+        </section>
+
+
+        <!-- SECCIÓN: descargar codigo-->
+        <section class="glass-card">
+            <h1><i class="bi bi-123"></i> Descargar plantilla</h1>
+             <a href="examen.zip" target="_self">Descargar plantilla </a>
+           
+        </section>
+
+    </main>
+
+    <footer>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
